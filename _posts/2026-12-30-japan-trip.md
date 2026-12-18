@@ -1,0 +1,83 @@
+# Thăm lại chốn xưa - 2
+
+Nửa cuối tháng 12, nhân tiện chuyến công tác ở Nhật Bản, lại đúng lịch 2 thằng
+nghỉ cuối kỳ nên quyết định cẳ nhà làm một chuyến mà lâu nay vẫn dự định, cho 
+2 thằng ku trở lại chỗ tuổi thơ nó đã trải qua xem nhớ được bao nhiêu.
+
+## Tuần đầu tiên công chiện (12-18/12).
+Tính ra về nước cũng đã gần 5 năm, lần đi công tác trước cũng 3 năm rồi, nhưng đặt
+chân xuống sân bay vẫn thấy dường mọi thứ vẫn rất thuộc, dường như ngày hôm qua mình
+vẫn còn đang ở đây.
+
+Poster ở sân bay.
+
+![poster](/assets/2026_japan_trip/w1/poster.jpeg)
+
+Cảm giác quen thuộc chồng đạp lên nhau ùa vể đến mức mình phải bảo bọn nó, "tụi mày
+bình tĩnh, để tao làm cốc caffe ngon mát bổ nhớ ngày xưa đã". Vào cửa hàng tiện ích
+làm tý caffe đá, rồi sau đó chơi thêm lon boss, hồi mới sang mình chê nó nhạt, uống rồi
+mới hiểu caffe cũng có nhiều cách thưởng thức, vậy thôi.
+
+![ice](/assets/2026_japan_trip/w1/ice_coffe.jpeg)
+
+![coffe](/assets/2026_japan_trip/w1/lon_coffe.jpeg)
+
+Mình sang sớm hơn 1 ngày vì tính tìm bib cho cái giải Mt.Fuji marathon, nhưng rất tiếc
+ông anh quen cũ không tìm được bib rụng, nên chuyển qua đăng ký cái giải ao làng ở Yokohama.  
+Ở nhờ nhà anh chị Minh - Liên, vừa là bạn, vừa là đồng nghiệp với cả vợ
+chồng mình trước kia, nhà anh chị có 3 đứa cũng loanh quanh tuổi với 2 đứa nhà mình,
+nên thi thoảng cũng trao đổi việc nuôi dạy con cái. Anh chị có con nhà to vật vã ở 
+ngoại ô chỗ Sagamihara, nhưng thích chỗ có không gian rộng rãi, nên mua đất và làm nhà 
+ở Tokyo, cạnh một con sông với triền đê rộng bát ngát, quy hoạch đủ mọi sân thể thao, 
+từ bóng chày, cầu lông. Trên đường mình đi bộ đến thì bờ sông toàn dân chạy bộ.
+
+<bổ sung ảnh chỗ nhà anh chị Minh Liên>
+
+Sáng ngày 13 mình Chạy dọc bờ sông Tsurumi, bib đeo ở tay, chạy xong phải nộp lại, đến các trạm phải dừng lại 
+chạm vào cho nó kêu bip bip thì mới được chạy tiếp, đường chạy qua 1 ngã tư, đến đèn đỏ 
+thì phải dừng lại (may mắn lượt của mình mặc dù đèn đỏ đội crew ra hiệu đợi, nhưng xe chưa đến nên mình vọt luôn, 
+dù sao thì cũng không nên thế). 
+
+![tsurumi_marathon](/assets/2026_japan_trip/w1/tsurumi_marathon.jpeg)
+
+Đây cũng là giải chạy cuối dùng con Garmin Instint-2, một con đồ 
+hồ cực kỳ yêu thích, thiết kế theo chuẩn quân đội, bền bỉ, nồi đồng cối đá, màn hình đen trắng rõ nét, tối giản, không màu mè diêm dúa.
+Nhược điểm lớn nhất của nó là pin không đủ để mình chạy ultra-trail,
+và firmware lỗi thi thoảng bị reset giữa lúc đang chạy, mà bọn Garmin không chịu sửa (
+cũng có thể không sửa được). Mình đã tìm đủ mọi cách để khắc phục, từ đơn giản hóa bản đồ để giảm dung lượng,
+thiết lập tự động nhảy sang chế độ tiết kiệm pin, nhưng VMM2026 vẫn hết pin mặc dù mình về đích tầm 23 tiếng.
+Nó đã cùng mình trải qua bao nhiêu race rồi, mang những thứ không thể bỏ đi được, tạm thời
+cho thằng em mượn, sau này nó không dùng hoặc mua con mới thì bắt nó trả để thi thoảng
+ngắm nó ôn lại kỷ niệm xưa.
+
+![garmin](/assets/2026_japan_trip/w1/garmin.jpeg)
+
+Ở Việt Nam chạy thì sợ trời nóng, nhưng kể lạnh quá cũng không quen, mình lại không dùng
+đồ dài ống nên run cầm cập, khởi động mãi mà không ấm người lên được, chạy xong áo vẫn khô, 
+3km hơi đuối, cảm giác lết không nổi, nhưng dù sao vẫn cố được cái PR kỷ niệm.
+
+![result](/assets/2026_japan_trip/w1/result.jpeg)
+
+Tuần đầu về cơ bản là đi làm, đi công chiện má :D. Năm nay nhân dịp 7 năm thành lập,
+nên công ty muốn mọi người qua gặp mặt, họp hành, tụ tập tý. Tiện thể ở 1 tuần làm việc
+tranh thủ trao đổi với nhóm mình đang làm việc cùng.  
+Lần trước sang mỗi mình ở Việt Nam, đợt này có thêm 2 thanh niên, 1 đồng chí người Sài Gòn ở sẵn ở Nhật, 
+1 đứa cũng làm từ xa ở Hà Nội nên trưa rủ nhau đi ăn cơm cũng đỡ lẻ loi.
+Đợt nay đông hơn lần trước, nhóm ở Ấn khá đông, ở Mẽo có nhưng ít hơn.
+
+Cả đội ở chung ở khách sạn, nhìn chung đội Ấn khá hòa nhã, khá thân thiện, dễ gần, dễ bắt chuyện.
+Hôm thì buổi sáng, nếu sáng mưa thì tối, mình hay làm mấy km lòng vòng, trời hơi lạnh nhưng cũng muốn đi ngó
+nghiêng chút, có lần về muộn gặp đội Ấn bắt đầu đi làm, từ đó nó gọi mình là Marathon man.
+Lại lợi thế của dân chạy bộ là thế, 1 cung 10km là đủ quan sát được toàn cảnh khu mình mới đến rồi.
+
+Thứ 4, công ty tổ chức tiệc trên thuyền, lượn lờ trên dòng sông ở Tokyo, chẳng biết là
+sông gì, cũng hay hay, anh em ăn uống tý rồi chụp ảnh, mới ngày nào vào cty đó mà mình cũng
+gần được 6 năm rồi đấy.
+
+![company_party](/assets/2026_japan_trip/w1/company_party.jpeg)
+
+## Tuần thứ 2 thăm lại chốn xưa (19-26/12).
+todo
+
+## Tuần thứ 3 lượn lờ (26/12-02/1).
+todo
