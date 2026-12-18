@@ -31,8 +31,6 @@ ngoại ô chỗ Sagamihara, nhưng thích chỗ có không gian rộng rãi, n�
 ở Tokyo, cạnh một con sông với triền đê rộng bát ngát, quy hoạch đủ mọi sân thể thao, 
 từ bóng chày, cầu lông. Trên đường mình đi bộ đến thì bờ sông toàn dân chạy bộ.
 
-<bổ sung ảnh chỗ nhà anh chị Minh Liên>
-
 Sáng ngày 13 mình Chạy dọc bờ sông Tsurumi, bib đeo ở tay, chạy xong phải nộp lại, đến các trạm phải dừng lại 
 chạm vào cho nó kêu bip bip thì mới được chạy tiếp, đường chạy qua 1 ngã tư, đến đèn đỏ 
 thì phải dừng lại (may mắn lượt của mình mặc dù đèn đỏ đội crew ra hiệu đợi, nhưng xe chưa đến nên mình vọt luôn, 
