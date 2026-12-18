@@ -74,8 +74,6 @@ Thứ 4, công ty tổ chức tiệc trên thuyền, lượn lờ trên dòng s�
 sông gì, cũng hay hay, anh em ăn uống tý rồi chụp ảnh, mới ngày nào vào cty đó mà mình cũng
 gần được 6 năm rồi đấy.
 
-![company_party](/assets/2026_japan_trip/w1/company_party.jpeg)
-
 ## Tuần thứ 2 thăm lại chốn xưa (19-26/12).
 todo
 
