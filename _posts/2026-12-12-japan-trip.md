@@ -24,7 +24,7 @@ mới hiểu caffe cũng có nhiều cách thưởng thức, vậy thôi.
 
 Mình sang sớm hơn 1 ngày vì tính tìm bib cho cái giải Mt.Fuji marathon, nhưng rất tiếc
 ông anh quen cũ không tìm được bib rụng, nên chuyển qua đăng ký cái giải ao làng ở Yokohama.  
-Ở nhờ nhà anh chị Minh - Liên, vừa là bạn, vừa là đồng nghiệp với cả vợ
+Ở nhờ nhà anh chị Minh - Liên hôm dó, anh chị vừa là bạn, vừa là đồng nghiệp với cả vợ
 chồng mình trước kia, nhà anh chị có 3 đứa cũng loanh quanh tuổi với 2 đứa nhà mình,
 nên thi thoảng cũng trao đổi việc nuôi dạy con cái. Anh chị có con nhà to vật vã ở 
 ngoại ô chỗ Sagamihara, nhưng thích chỗ có không gian rộng rãi, nên mua đất và làm nhà 
