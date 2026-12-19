@@ -1,7 +1,7 @@
 # Thăm lại chốn xưa - 2
 
-Nửa cuối tháng 12, nhân tiện chuyến công tác ở Nhật Bản, lại đúng lịch 2 thằng
-nghỉ cuối kỳ nên quyết định cẳ nhà làm một chuyến mà lâu nay vẫn dự định, cho 
+Nửa cuối tháng 12, nhân tiện chuyến công tác ở Nhật Bản, lại đúng lịch 2 thằng con 
+nghỉ cuối kỳ nên quyết định cả nhà làm một chuyến mà lâu nay vẫn dự định, cho 
 2 thằng ku trở lại chỗ tuổi thơ nó đã trải qua xem nhớ được bao nhiêu.
 
 ## Tuần đầu tiên công chiện (12-18/12).
@@ -41,8 +41,9 @@ dù sao thì cũng không nên thế).
 Đây cũng là giải chạy cuối dùng con Garmin Instint-2, một con đồ 
 hồ cực kỳ yêu thích, thiết kế theo chuẩn quân đội, bền bỉ, nồi đồng cối đá, màn hình đen trắng rõ nét, tối giản, không màu mè diêm dúa.
 Nhược điểm lớn nhất của nó là pin không đủ để mình chạy ultra-trail,
-và firmware lỗi thi thoảng bị reset giữa lúc đang chạy, mà bọn Garmin không chịu sửa (
-cũng có thể không sửa được). Mình đã tìm đủ mọi cách để khắc phục, từ đơn giản hóa bản đồ để giảm dung lượng,
+còn việc firmware lỗi thi thoảng bị reset giữa lúc đang chạy, mà bọn Garmin không chịu sửa 
+(cũng có thể không sửa được), thì cũng tạm chấp nhận. 
+Mình đã tìm đủ mọi cách để khắc phục, từ đơn giản hóa bản đồ để giảm dung lượng,
 thiết lập tự động nhảy sang chế độ tiết kiệm pin, nhưng VMM2026 vẫn hết pin mặc dù mình về đích tầm 23 tiếng.
 Nó đã cùng mình trải qua bao nhiêu race rồi, mang những thứ không thể bỏ đi được, tạm thời
 cho thằng em mượn, sau này nó không dùng hoặc mua con mới thì bắt nó trả để thi thoảng
