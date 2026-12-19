@@ -44,7 +44,7 @@ Nhược điểm lớn nhất của nó là pin không đủ để mình chạy 
 còn việc firmware lỗi thi thoảng bị reset giữa lúc đang chạy, mà bọn Garmin không chịu sửa 
 (cũng có thể không sửa được), thì cũng tạm chấp nhận. 
 Mình đã tìm đủ mọi cách để khắc phục, từ đơn giản hóa bản đồ để giảm dung lượng,
-thiết lập tự động nhảy sang chế độ tiết kiệm pin, nhưng VMM2026 vẫn hết pin mặc dù mình về đích tầm 23 tiếng.
+thiết lập tự động nhảy sang chế độ tiết kiệm pin, nhưng [VMM2026](https://truongpt.github.io/2026/09/22/vmm2026.html) vẫn hết pin mặc dù mình về đích tầm 23 tiếng.
 Nó đã cùng mình trải qua bao nhiêu race rồi, mang những thứ không thể bỏ đi được, tạm thời
 cho thằng em mượn, sau này nó không dùng hoặc mua con mới thì bắt nó trả để thi thoảng
 ngắm nó ôn lại kỷ niệm xưa.
@@ -72,9 +72,30 @@ Lại lợi thế của dân chạy bộ là thế, 1 cung 10km là đủ quan s
 Thứ 4, công ty tổ chức tiệc trên thuyền, lượn lờ trên dòng sông ở Tokyo, chẳng biết là
 sông gì, cũng hay hay, anh em ăn uống tý rồi chụp ảnh, mới ngày nào vào cty đó mà mình cũng
 gần được 6 năm rồi đấy.
+![company_party](/assets/2026_japan_trip/w1/company_party.jpeg)
 
 ## Tuần thứ 2 thăm lại chốn xưa (19-26/12).
-todo
+
+Vợ con sáng 20 mới sang, thứ 7 hôm 19 mình rời khách sạn mà công ty đặt để đến chỗ
+nhà mình thuê ở hơn 30 phút đi tàu, 11h xong xuôi checkin, trời đẹp, nên làm 1 vòng Tokyo theo đúng
+đường Yamanote như [ngày xưa](https://truongpt.github.io/2019/12/22/cuoi-nam-2019.html),
+bonus theo mấy km từ nhà ra đến ga Tokyo để bắt đầu vòng chạy, giờ đây "tôi là runner" rồi mà :)), 
+cũng là dịp để thử khả năng dẫn đường của con Coros Nomad :). Vẫn như ngày xưa, lá vàng cuối mùa nhưng vẫn còn, điều
+đặc biệt là lúc chạy xong mới thấy mình vẽ đường giống như chiếc lá luôn :)). Vừa chạy thong
+dong vừa ngắm cảnh, cũng không quên dừng lại thêm chút ở mấy cái ga ngày xưa lúc đi làm ở đó,
+đặc biệt là Gotanda, ga đầu tiên đi làm ở Tokyo.
+
+Đường chạy thành ra trông giống chiếc là vàng, hay thật.
+![yamanote_run](/assets/2026_japan_trip/w1/yamanote_run.png)
+
+![lavang](/assets/2026_japan_trip/w1/lavang.jpeg)
+
+![tokyo_1](/assets/2026_japan_trip/w1/tokyo_1.jpeg)
+
+![tokyo_2](/assets/2026_japan_trip/w1/tokyo_2.jpeg)
+
+Ga Gotanda, ga đi làm đầu tiên ở Tokyo.
+![gotanda](/assets/2026_japan_trip/w1/gotanda.jpeg)
 
 ## Tuần thứ 3 lượn lờ (26/12-02/1).
 todo
