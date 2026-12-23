@@ -83,9 +83,9 @@ bonus theo mấy km từ nhà ra đến ga Tokyo để bắt đầu vòng chạy
 cũng là dịp để thử khả năng dẫn đường của con Coros Nomad :). Vẫn như ngày xưa, lá vàng cuối mùa nhưng vẫn còn, điều
 đặc biệt là lúc chạy xong mới thấy mình vẽ đường giống như chiếc lá luôn :)). Vừa chạy thong
 dong vừa ngắm cảnh, cũng không quên dừng lại thêm chút ở mấy cái ga ngày xưa lúc đi làm ở đó,
-đặc biệt là Gotanda, ga đầu tiên đi làm ở Tokyo.
+đặc biệt là Gotanda, ga đầu tiên đi làm ở Tokyo.  
+Đường chạy thành ra trông giống chiếc là vàng, ngộ thật.
 
-Đường chạy thành ra trông giống chiếc là vàng, hay thật.
 ![yamanote_run](/assets/2026_japan_trip/w1/yamanote_run.png)
 
 ![lavang](/assets/2026_japan_trip/w1/lavang.jpeg)
@@ -96,6 +96,10 @@ dong vừa ngắm cảnh, cũng không quên dừng lại thêm chút ở mấy 
 
 Ga Gotanda, ga đi làm đầu tiên ở Tokyo.
 ![gotanda](/assets/2026_japan_trip/w1/gotanda.jpeg)
+
+Ngày 20 ra sân bay đón vợ con sang, đúng ngày mưa phùn, lạnh 2 độ C, cả nhà về nghỉ ngơi, với
+đi loanh quanh chỗ thuê trọ, ga Shinkoiwa, ngay trước ga có khu chợ ngoài trời, có vẻ hơi hướng
+phố tàu, nhiều quán ăn uống ... 2 thằng muốn thử lại món mỳ Ramen với cơm bò Gyudon để gợi nhớ tuổi thơ.
 
 ## Tuần thứ 3 lượn lờ (26/12-02/1).
 todo
