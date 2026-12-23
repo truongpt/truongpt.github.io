@@ -76,7 +76,7 @@ gần được 6 năm rồi đấy.
 
 ## Tuần thứ 2 thăm lại chốn xưa (19-26/12).
 
-Vợ con sáng 20 mới sang, thứ 7 hôm 19 mình rời khách sạn mà công ty đặt để đến chỗ
+- Vợ con sáng 20 mới sang, thứ 7 hôm 19 mình rời khách sạn mà công ty đặt để đến chỗ
 nhà mình thuê ở hơn 30 phút đi tàu, 11h xong xuôi checkin, trời đẹp, nên làm 1 vòng Tokyo theo đúng
 đường Yamanote như [ngày xưa](https://truongpt.github.io/2019/12/22/cuoi-nam-2019.html),
 bonus theo mấy km từ nhà ra đến ga Tokyo để bắt đầu vòng chạy, giờ đây "tôi là runner" rồi mà :)), 
@@ -97,9 +97,29 @@ dong vừa ngắm cảnh, cũng không quên dừng lại thêm chút ở mấy 
 Ga Gotanda, ga đi làm đầu tiên ở Tokyo.
 ![gotanda](/assets/2026_japan_trip/w1/gotanda.jpeg)
 
-Ngày 20 ra sân bay đón vợ con sang, đúng ngày mưa phùn, lạnh 2 độ C, cả nhà về nghỉ ngơi, với
+- Ngày 20 ra sân bay đón vợ con sang, đúng ngày mưa phùn, lạnh 2 độ C, cả nhà về nghỉ ngơi, với
 đi loanh quanh chỗ thuê trọ, ga Shinkoiwa, ngay trước ga có khu chợ ngoài trời, có vẻ hơi hướng
 phố tàu, nhiều quán ăn uống ... 2 thằng muốn thử lại món mỳ Ramen với cơm bò Gyudon để gợi nhớ tuổi thơ.
+
+- Ngày 21, trời đã lạnh, lại thêm mưa phùn càng thêm lạnh. Sáng lượn lờ ra ga Tokyo, rồi
+trưa đến Shinjuku, chiều qua Shibuya cho thằng con chụp ảnh với tượng con chó Hachiko, lần
+nó đọc sách về con chó này mình đã hứa với nó sẽ đưa nó đến cổng ga này để tìm tượng con chó.
+Chiều cả nhà qua thăm nhà anh chị Minh - Liên.
+
+- Ngày 22, lượn lờ cảng Yokohama, chỗ ngày xưa thi thoảng cả nhà cuối tuần đi chơi. Rồi trở lại
+chỗ nhà cũ, qua trường cấp 1 thằng ku con học, rồi qua chỗ trường mẫu giáo, đúng lúc các cô
+đang ở cổng để trả trẻ cho bố mẹ đến đón, nên cả nhà qua chào hỏi, chỉ tiếc là cô giáo dạy thằng ku
+ngày xưa hôm nay nghỉ, nhưng vẫn có cô nhớ tên nó, chắc vì nó là đứa nước ngoài du nhất lúc đó học
+ở trường. Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình ở lâu nhất, cũng như
+[lần trước](https://truongpt.github.io/2023/10/26/tro-lai-Nhat-ban.html), nhà mình không gặp được
+lại bà hàng xóm, xe đạp cũ cũng được dọn dẹp đi, may mắn có qua nhà ông Núi-Cười (chữ hán của ông
+như thế nên ngày xưa mình gọi vậy cho ông đỡ biết khi mình nói tiêng Việt), ông làm trong hội 
+các cụ ở đấy, cũng bảo khá là buồn vì không có liên lạc gì của bà, có lẽ bà mất rồi. Lúc đầu ông cụ
+không nhớ, nhưng sau đó giới thiệu thì nhớ ngay nhà mình, vì có lần mình mới ông uống trà Việt
+mà mình cố ý pha thật đặc nên rất đắng :)).
+
+- Ngày 23, lượn lờ phố điện tử Akigabara, đi chùa Asakusa, và dạo chơi ở hoàng cung Nhật bản.
+
 
 ## Tuần thứ 3 lượn lờ (26/12-02/1).
 todo
