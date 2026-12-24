@@ -129,7 +129,7 @@ ngày xưa hôm nay nghỉ, nhưng vẫn có cô nhớ tên nó, chắc vì nó 
 2 để tiện việc đi lại.
 ![22_yabe](/assets/2026_japan_trip/w2/22_yabe.jpeg)
 
-- Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình ở lâu nhất, cũng như
+- Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình nhiều kỷ niệm ở đây, cũng như
 [lần trước](https://truongpt.github.io/2023/10/26/tro-lai-Nhat-ban.html), nhà mình không gặp được
 lại bà hàng xóm - gọi bà bằng tên thân mật là Cha-chan - xe đạp cũ lần trước mình đến vẫn còn thì nay đã dọn dẹp đi, may mắn có qua nhà và gặp được ông Núi-Cười (chữ hán của ông
 như thế nên ngày xưa mình gọi vậy cho ông đỡ biết khi mình nói tiêng Việt), ông làm trong hội 
