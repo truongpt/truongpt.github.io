@@ -102,25 +102,58 @@ Ga Gotanda, ga đi làm đầu tiên ở Tokyo.
 đi loanh quanh chỗ thuê trọ, ga Shinkoiwa, ngay trước ga có khu chợ ngoài trời, có vẻ hơi hướng
 phố tàu, nhiều quán ăn uống ... 2 thằng muốn thử lại món mỳ Ramen với cơm bò Gyudon để gợi nhớ tuổi thơ.
 
+![20_donvocon](/assets/2026_japan_trip/w2/20_donvocon.jpeg)
+
+Đi ăn mỳ Ramen.
+![20_ramen](/assets/2026_japan_trip/w2/20_ramen.jpeg)
+
 - Ngày 21, trời đã lạnh, lại thêm mưa phùn càng thêm lạnh. Sáng lượn lờ ra ga Tokyo, rồi
 trưa đến Shinjuku, chiều qua Shibuya cho thằng con chụp ảnh với tượng con chó Hachiko, lần
 nó đọc sách về con chó này mình đã hứa với nó sẽ đưa nó đến cổng ga này để tìm tượng con chó.
 Chiều cả nhà qua thăm nhà anh chị Minh - Liên.
 
-- Ngày 22, lượn lờ cảng Yokohama, chỗ ngày xưa thi thoảng cả nhà cuối tuần đi chơi. Rồi trở lại
-chỗ nhà cũ, qua trường cấp 1 thằng ku con học, rồi qua chỗ trường mẫu giáo, đúng lúc các cô
+Ở ga Shinjuku.
+![21_shinjuku](/assets/2026_japan_trip/w2/21_shinjuku.jpeg)
+
+Chụp ảnh với tượng chó Hachiko ở ga Shibuya.
+![21_sibuya](/assets/2026_japan_trip/w2/21_sibuya.jpeg)
+
+- Ngày 22, lượn lờ cảng Yokohama, chỗ ngày xưa thi thoảng cả nhà cuối tuần đi chơi. 
+
+![22_yokohama](/assets/2026_japan_trip/w2/22_yokohama.jpeg)
+
+- Sau đó trở lại chỗ nhà cũ, qua trường cấp 1 thằng ku con học, rồi qua chỗ trường mẫu giáo, đúng lúc các cô
 đang ở cổng để trả trẻ cho bố mẹ đến đón, nên cả nhà qua chào hỏi, chỉ tiếc là cô giáo dạy thằng ku
-ngày xưa hôm nay nghỉ, nhưng vẫn có cô nhớ tên nó, chắc vì nó là đứa nước ngoài du nhất lúc đó học
-ở trường. Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình ở lâu nhất, cũng như
+ngày xưa hôm nay nghỉ, nhưng vẫn có cô nhớ tên nó, chắc vì nó là đứa nước ngoài duy nhất lúc đó học
+ở trường. Chỗ này ở gần ga Totsuka, ở thành phố Yokohama, cả nhà chuyển ra đây trước khi sinh đứa thứ
+2 để tiện việc đi lại.
+![22_yabe](/assets/2026_japan_trip/w2/22_yabe.jpeg)
+
+- Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình ở lâu nhất, cũng như
 [lần trước](https://truongpt.github.io/2023/10/26/tro-lai-Nhat-ban.html), nhà mình không gặp được
-lại bà hàng xóm, xe đạp cũ cũng được dọn dẹp đi, may mắn có qua nhà ông Núi-Cười (chữ hán của ông
+lại bà hàng xóm - gọi bà bằng tên thân mật là Cha-chan - xe đạp cũ lần trước mình đến vẫn còn thì nay đã dọn dẹp đi, may mắn có qua nhà và gặp được ông Núi-Cười (chữ hán của ông
 như thế nên ngày xưa mình gọi vậy cho ông đỡ biết khi mình nói tiêng Việt), ông làm trong hội 
-các cụ ở đấy, cũng bảo khá là buồn vì không có liên lạc gì của bà, có lẽ bà mất rồi. Lúc đầu ông cụ
+các cụ ở đây, cũng bảo khá là buồn vì không có liên lạc gì của bà, có lẽ bà mất rồi. Lúc đầu ông cụ
 không nhớ, nhưng sau đó giới thiệu thì nhớ ngay nhà mình, vì có lần mình mới ông uống trà Việt
 mà mình cố ý pha thật đặc nên rất đắng :)).
 
+- Khu tập thể Iijima khá lớn, lâu đời, thể hiện rõ vấn đề hiện tại sự gìà hóa của Nhật Bản, chủ yếu là các cụ sống ở đây, buổi tối vắng
+ít người ra đường, khác hẳn những khu tập thể ở Việt Nam.
+![22_iijima](/assets/2026_japan_trip/w2/22_iijima.jpeg)
+
 - Ngày 23, lượn lờ phố điện tử Akigabara, đi chùa Asakusa, và dạo chơi ở hoàng cung Nhật bản.
 
+Vớt vát chút là vàng cuối mùa.
+![23_lavang](/assets/2026_japan_trip/w2/23_lavang.jpeg)
+
+Ở cổng chùa Shinshou-ji (chùa lớn ở Tokyo, chỗ cổng nhìn được tháp SkyTree).
+![23_asakusa](/assets/2026_japan_trip/w2/23_asakusa.jpeg)
+
+- Ngày 24, cả nhà di chuyển bằng tàu cao tốc lên khu trượt tuyết ở Niigata, mặc dù tính toán cẩn
+thận nhưng đúng mấy ngày lên tuyết lại ngừng rơi.
+
+Trong lúc đợi tàu, 2 thằng tranh thu làm cái ảnh với tàu Hayabusa.
+![24_shinkansen](/assets/2026_japan_trip/w2/24_shinkansen.jpeg)
 
 ## Tuần thứ 3 lượn lờ (26/12-02/1).
 todo
