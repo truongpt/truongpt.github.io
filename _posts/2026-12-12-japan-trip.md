@@ -83,11 +83,11 @@ dong vừa ngắm cảnh, cũng không quên dừng lại thêm chút ở mấy 
 Đường chạy thành ra trông giống chiếc là vàng, ngộ thật.
 ![yamanote_run](/assets/2026_japan_trip/w1/yamanote_run.png)
 
-- Lá vàng (icho).
-![lavang](/assets/2026_japan_trip/w1/lavang.jpeg)
+  - Lá vàng (icho).
+    ![lavang](/assets/2026_japan_trip/w1/lavang.jpeg)
 
-- Dọc đường Yamanote.
-![tokyo_1](/assets/2026_japan_trip/w1/tokyo_1.jpeg)
+  - Dọc đường Yamanote.
+    ![tokyo_1](/assets/2026_japan_trip/w1/tokyo_1.jpeg)
 
 - Dọc đường Yamanote.
 ![tokyo_2](/assets/2026_japan_trip/w1/tokyo_2.jpeg)
