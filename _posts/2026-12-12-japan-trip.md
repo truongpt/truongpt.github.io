@@ -195,9 +195,9 @@ kéo nhau đi ngâm nước nóng, cơm trưa để 3h xuất phát.
   bứt rứt vì lỡ mất trải nghiệm chơi tuyết của cả nhà.
     ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_duong.jpeg)
   - Cả nhà trong tuyết.
-    ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_duong.jpeg)
+    ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_tuyet_4.jpeg)
   - Tạm biệt Niigata, hẹn ngày gặp lại.
-    ![26_tuyet_4.jpeg](/assets/2026_japan_trip/w2/26_tuyet_4.jpeg)
+    ![26_tuyet_4.jpeg](/assets/2026_japan_trip/w2/26_byte_niigata.jpeg)
 
 ## Tuần thứ 3 trải nghiệm những chỗ mới (26/12-02/1).
 1 tuần ở vùng Kanto gồm Osaka, Nara, Kyoto, lượn qua Nagoya tụ tập với mấy đứa em.
