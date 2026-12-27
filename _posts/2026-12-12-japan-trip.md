@@ -187,7 +187,9 @@ kéo nhau đi ngâm nước nóng, cơm trưa để 3h xuất phát.
     ![26_tuyet](/assets/2026_japan_trip/w2/26_tuyet.jpeg)
   - 2 thằng nghịch tuyết, hết trượt đến nằm lăn trong tuyết.
     ![26_tuyet_1](/assets/2026_japan_trip/w2/26_tuyet_1.jpeg)
+    
     ![26_tuyet_2](/assets/2026_japan_trip/w2/26_tuyet_2.jpeg)
+    
     ![26_tuyet_3](/assets/2026_japan_trip/w2/26_tuyet_3.jpeg)
   - Đây là Dương, vợ tôi, cô nàng đang rất phấn khích khi tuyết rơi, sau khi nguyên 2 ngày cảm giác rất
   bứt rứt vì lỡ mất trải nghiệm chơi tuyết của cả nhà.
