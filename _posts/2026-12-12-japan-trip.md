@@ -5,6 +5,9 @@ nghỉ cuối kỳ nên quyết định cả nhà làm một chuyến mà lâu n
 2 thằng ku trở lại chỗ tuổi thơ nó đã trải qua xem nhớ được bao nhiêu.
 
 ## Tuần đầu tiên công chiện (12-18/12).
+Tuần cho công việc, nhưng cũng cố gắng "la liếm" chỗ nào để tham gia cái giải chạy,
+mấy khi được sang tận Nhật Bản đâu :).
+
 - Tính ra về nước cũng đã gần 5 năm, lần đi công tác trước cũng 3 năm rồi, nhưng đặt
 chân xuống sân bay vẫn thấy dường mọi thứ vẫn rất thuộc, dường như ngày hôm qua mình
 vẫn còn đang ở đây.
@@ -55,7 +58,7 @@ ngắm nó ôn lại kỷ niệm xưa.
   - New HM PR :)
     ![result](/assets/2026_japan_trip/w1/result.jpeg)
 
-- Tuần đầu về cơ bản là đi làm, đi công chiện má :D. Năm nay nhân dịp 7 năm thành lập,
+- Tuần đầu về cơ bản là đi làm, đi công chiện mà :D. Năm nay nhân dịp 7 năm thành lập,
 nên công ty muốn mọi người qua gặp mặt, họp hành, tụ tập tý. Tiện thể ở 1 tuần làm việc
 tranh thủ trao đổi với nhóm mình đang làm việc cùng.  
 Lần trước sang mỗi mình ở Việt Nam, đợt này có thêm 2 thanh niên, 1 đồng chí người Sài Gòn ở sẵn ở Nhật, 
@@ -74,6 +77,8 @@ gần được 6 năm rồi đấy.
     ![company_party](/assets/2026_japan_trip/w1/company_party.jpeg)
 
 ## Tuần thứ 2 thăm lại chốn xưa (19-26/12).
+Đón vợ con, cả nhà lượn lờ lại Tokyo, những chỗ ngày xưa thi thoảng vẫn thường đi chơi,
+đặc biệt về 2 chỗ ở cũ.
 
 - Vợ con sáng 20 mới sang, thứ 7 hôm 19 mình rời khách sạn mà công ty đặt để đến chỗ
 nhà mình thuê ở hơn 30 phút đi tàu, 11h xong xuôi checkin, trời đẹp, nên làm 1 vòng Tokyo theo đúng
@@ -118,7 +123,7 @@ Chiều cả nhà qua thăm nhà anh chị Minh - Liên.
 ngày xưa hôm nay nghỉ, nhưng vẫn có cô nhớ tên nó, chắc vì nó là đứa nước ngoài duy nhất lúc đó học
 ở trường. Chỗ này ở gần ga Totsuka, ở thành phố Yokohama, cả nhà chuyển ra đây trước khi sinh đứa thứ
 2 để tiện việc đi lại.
-  - Yabe haigo (tòa nhà ở cũ từ 2018-2021).
+  - Yabe haigo (chỗ ở của cả nhà từ 2018-2021).
     ![22_yabe](/assets/2026_japan_trip/w2/22_yabe.jpeg)
 
 - Chập choạng tối, trở lại khu tập thể Ijima-danchi, chỗ nhà mình nhiều kỷ niệm ở đây, cũng như
@@ -150,12 +155,53 @@ thận nhưng đúng mấy ngày lên tuyết lại ngừng rơi. Bù lại cả
 khá là thích, không ồn áo, bể tắm nước nóng và nhà ăn có cửa kính ngắm thiên nhiên.
   - Trong lúc đợi tàu, 2 thằng tranh thu làm cái ảnh với tàu Hayabusa.
     ![24_shinkansen](/assets/2026_japan_trip/w2/24_shinkansen.jpeg)
+  - Ảnh trước khách sạn, có vẻ được xây khá lâu, theo kiểu như lâu đài cổ tích ở xử tuyết.
+    ![24_hotel_1](/assets/2026_japan_trip/w2/24_hotel_1.jpeg)
   - Chụp ảnh khu trượt tuyết trước khách sạn, đáng lẽ ra chỗ này phải tuyết trắng rồi đấy :))
     ![24_hotel](/assets/2026_japan_trip/w2/24_hotel.jpeg)
   - Mặc Yukata (một kiểu đơn giản của Kimono) để đi tắm Onsen (nước nóng).
     ![24_yukata](/assets/2026_japan_trip/w2/24_yukata.jpeg)
 
-- Ngày 25, nghỉ ngơi ở khách sạn, trông mong tuyết rơi ...
+- Ngày 25, tuyết vẫn chưa rơi, khi mà có tuyết thì khách sạn này thường có 1000 ~ 2000 khách,
+nhưng 2 hôm nay theo mình đếm thì chỉ có 3 gia đình đi ăn tối, cỡ khoảng 10~20 người :)). Riêng
+cả ngày hôm nay, ở trong phòng, thi thoảng lượn lờ đi dạo trong khách sạn chút vì nó khá lớn.
+Ăn sáng xong, đi ngâm nước nóng ở bể On-sen. Vợ tranh thủ làm việc, 2 thằng được xem hoạt hình
+thỏa thích. Mình tranh thủ xem lại bộ phim [Parker](https://vi.wikipedia.org/wiki/Parker_(phim_2013))
+đang xem dở trên máy bay khi đi sang, cái mình thích nhất là nhân vật chính có nguyên tắc căn bản 
+và tuân thủ triệt để (strict personal code of ethics).
+  - Bao nguyên cả nhà ăn buffer :)).
+    ![25_buffer](/assets/2026_japan_trip/w2/25_buffer.jpeg)
+  - Đón giáng sinh.
+    ![25_noel](/assets/2026_japan_trip/w2/25_noel.jpeg)
+  - Vì lên kế hoạch cho con được ngắm và chơi tuyết, nếu chiều cả nhà cố gắng thử tìm chỗ gần đó
+  để đi đến chơi, nhưng ở chỗ này việc đi lại không được thuận tiện, trời lại mưa nên cũng không
+  đi được, đành chốt nếu ngày mai vẫn không có tuyết thì sẽ điều chỉnh kế hoạch tiếp theo để vẫn
+  có thể cho mấy đứa nhỏ trải nghiệm được. Trước mắt điều chỉnh ở lại đến chiều 26 vì theo dự báo
+  là có tuyết trong sáng đó.
+    ![25_mua](/assets/2026_japan_trip/w2/25_mua.jpeg)
+- Ngày 26, trời không phụ lòng mong đợi, theo dự báo 3h sáng tuyết rơi, đúng giờ đó vợ chồng dậy
+thì thấy tuyết cũng bắt đầu rơi thật, sân bắt đầu trắng. Hình ảnh như cổ tích như lần trước bắt đầu hiện lên.
+Vậy cuối cùng kế hoạch vẫn thành công, 2 ông con trượt ván, nặn người tuyết đến tận hơn 12h trưa, rồi
+kéo nhau đi ngâm nước nóng, cơm trưa để 3h xuất phát.
+  - Cuối cùng tuyết cũng đã rơi.
+    ![26_tuyet](/assets/2026_japan_trip/w2/26_tuyet.jpeg)
+  - 2 thằng nghịch tuyết, hết trượt đến nằm lăn trong tuyết.
+    ![26_tuyet_1](/assets/2026_japan_trip/w2/26_tuyet_1.jpeg)
+    ![26_tuyet_2](/assets/2026_japan_trip/w2/26_tuyet_2.jpeg)
+    ![26_tuyet_3](/assets/2026_japan_trip/w2/26_tuyet_3.jpeg)
+  - Đây là Dương, vợ tôi, cô nàng đang rất phấn khích khi tuyết rơi, sau khi nguyên 2 ngày cảm giác rất
+  bứt rứt vì lỡ mất trải nghiệm chơi tuyết của cả nhà.
+    ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_duong.jpeg)
+  - Cả nhà trong tuyết.
+    ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_duong.jpeg)
+  - Tạm biệt Niigata, hẹn ngày gặp lại.
+    ![26_tuyet_4.jpeg](/assets/2026_japan_trip/w2/26_tuyet_4.jpeg)
 
-## Tuần thứ 3 lượn lờ (26/12-02/1).
-- todo
+## Tuần thứ 3 trải nghiệm những chỗ mới (26/12-02/1).
+1 tuần ở vùng Kanto gồm Osaka, Nara, Kyoto, lượn qua Nagoya tụ tập với mấy đứa em.
+- Ngày 26, 3h chiều đi xe bus ra ga, đón tàu cao tốc về Tokyo, và từ đó bắt tàu cao tốc ở đường ray
+khác xuống Shin-Osaka chuẩn bị cho 1 tuần khám phá vùng mới. Cả nhà thuê ở gần chỗ Namba, vốn là chỗ
+mà vợ mình đi qua còn bảo trông nó còn lấp lánh hơn Tokyo.
+- Ngày 27, đi tìm hoa Anh Đào nở sớm ở một cái vườn ươm, chắc kiểu như vườn Bách Thảo ở Hà Nội, sau đó
+kéo nhau đi Nara thăm chùa Todaiji, gần công viên Nara với đặc sản là Nai đầy đường chuyên rình xem
+có ai cho nó ăn hay không, ông con thứ 2 rất thích vuốt ve Nai :)).
