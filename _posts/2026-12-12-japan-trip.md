@@ -192,7 +192,7 @@ kéo nhau đi ngâm nước nóng, cơm trưa để 3h xuất phát.
     
     ![26_tuyet_3](/assets/2026_japan_trip/w2/26_tuyet_3.jpeg)
   - Đây là Dương, vợ tôi, cô nàng đang rất phấn khích khi tuyết rơi, sau khi nguyên 2 ngày cảm giác rất
-  bứt rứt vì lỡ mất trải nghiệm chơi tuyết của cả nhà.
+  bứt rứt vì sợ lỡ mất trải nghiệm chơi tuyết của cả nhà.
     ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_duong.jpeg)
   - Cả nhà trong tuyết.
     ![26_duong.jpeg](/assets/2026_japan_trip/w2/26_tuyet_4.jpeg)
