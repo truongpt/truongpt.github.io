@@ -173,7 +173,7 @@ và tuân thủ triệt để (strict personal code of ethics).
     ![25_buffer](/assets/2026_japan_trip/w2/25_buffer.jpeg)
   - Đón giáng sinh.
     ![25_noel](/assets/2026_japan_trip/w2/25_noel.jpeg)
-  - Vì lên kế hoạch cho con được ngắm và chơi tuyết, nếu chiều cả nhà cố gắng thử tìm chỗ gần đó
+  - Vì lên kế hoạch cho con được ngắm và chơi tuyết, nên vợ mình cân nhắc buổi chiều cả nhà cố gắng thử tìm chỗ gần đó
   để đi đến chơi, nhưng ở chỗ này việc đi lại không được thuận tiện, trời lại mưa nên cũng không
   đi được, đành chốt nếu ngày mai vẫn không có tuyết thì sẽ điều chỉnh kế hoạch tiếp theo để vẫn
   có thể cho mấy đứa nhỏ trải nghiệm được. Trước mắt điều chỉnh ở lại đến chiều 26 vì theo dự báo
