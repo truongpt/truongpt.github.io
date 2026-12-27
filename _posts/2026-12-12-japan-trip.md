@@ -142,9 +142,9 @@ mà mình cố ý pha thật đặc nên rất đắng :)).
     ![23_lavang](/assets/2026_japan_trip/w2/23_lavang.jpeg)
   - Vớt vát chút là vàng cuối mùa (2).
     ![23_lavang](/assets/2026_japan_trip/w2/23_lavang_1.jpeg)
-  - Trước cổng chùa Shinshou-ji (chùa lớn ở Tokyo, chỗ cổng nhìn được tháp SkyTree).
+  - Trước cổng chùa Senso-ji (chùa lớn ở Tokyo, chỗ cổng nhìn được tháp SkyTree).
     ![23_asakusa](/assets/2026_japan_trip/w2/23_asakusa.jpeg)
-  - Cổng chính chùa Shinshou-ji.
+  - Cổng chính chùa Senso-ji.
     ![23_asakusa_1](/assets/2026_japan_trip/w2/23_asakusa_1.jpeg)
   - Tranh thủ ở cây Hoa Anh Đào nở sớm ở chùa.
     ![23_sakura](/assets/2026_japan_trip/w2/23_sakura.jpeg)
