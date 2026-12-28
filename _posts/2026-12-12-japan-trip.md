@@ -200,10 +200,39 @@ kéo nhau đi ngâm nước nóng, cơm trưa để 3h xuất phát.
     ![26_tuyet_4.jpeg](/assets/2026_japan_trip/w2/26_byte_niigata.jpeg)
 
 ## Tuần thứ 3 trải nghiệm những chỗ mới (26/12-02/1).
-1 tuần ở vùng Kanto gồm Osaka, Nara, Kyoto, lượn qua Nagoya tụ tập với mấy đứa em.
-- Ngày 26, 3h chiều đi xe bus ra ga, đón tàu cao tốc về Tokyo, và từ đó bắt tàu cao tốc ở đường ray
-khác xuống Shin-Osaka chuẩn bị cho 1 tuần khám phá vùng mới. Cả nhà thuê ở gần chỗ Namba, vốn là chỗ
-mà vợ mình đi qua còn bảo trông nó còn lấp lánh hơn Tokyo.
+1 tuần ở vùng Kansai gồm Osaka, Nara, Kyoto, lượn qua Nagoya tụ tập với mấy đứa em. Trước đây
+cũng đi công tác 2 lần, với có thêm 1 lần xuống chơi cùng mấy đứa em. Nếu Tokyo được ví như
+Hà Nội thì nghe đâu Osaka nhộn nhịp như Sài Gòn, dân dưới này cũng thân thiện hơn, giọng nói
+cũng có ngữ âm khác, nhưng đó là nghe nói thôi, mình người nước ngoài nên cũng khó cảm nhận được,
+mỗi thấy tàu xe dưới này màu mè hơn, phía trong được dán và treo nhiều tờ quảng cáo hơn, cũng
+có vẻ ồn hơn ở Tokyo.
+
+- Ngày 26, 3h chiều đi xe bus từ khu trượt tuyết ra ga, đón tàu cao tốc về Tokyo, và từ đó bắt tàu cao tốc ở đường ray
+khác xuống Shin-Osaka chuẩn bị cho 1 tuần khám phá vùng mới. Cả nhà thuê ở gần chỗ Namba, vốn là chỗ khá nhộn nhịp của Osaka,
+vợ mình đi qua còn bảo trông nó còn lấp lánh hơn Tokyo. Ấn tượng đầu tiên là đi ăn đêm bát mỳ Ramem, do mỗi mình đói, quán
+nó bắt được gần tiếng đồng hồ.
+
 - Ngày 27, đi tìm hoa Anh Đào nở sớm ở một cái vườn ươm, chắc kiểu như vườn Bách Thảo ở Hà Nội, sau đó
 kéo nhau đi Nara thăm chùa Todaiji, gần công viên Nara với đặc sản là Nai đầy đường chuyên rình xem
 có ai cho nó ăn hay không, ông con thứ 2 rất thích vuốt ve Nai :)).
+  - Khám phá vườn thực vật, trời xanh, hồ rộng ...
+    ![27_vuonthucvat.jpeg](/assets/2026_japan_trip/w3/27_vuonthucvat.jpeg)
+  - Vườn hoa Tulip.
+    ![27_vuonthucvat_1.jpeg](/assets/2026_japan_trip/w3/27_vuonthucvat_1.jpeg)
+  - Hoa Anh Đào nở sớm.
+    ![27_vuonthucvat_2.jpeg](/assets/2026_japan_trip/w3/27_vuonthucvat_2.jpeg)
+  - Cây lá đỏ rụng muộn.
+    ![27_vuonthucvat_3.jpeg](/assets/2026_japan_trip/w3/27_vuonthucvat_3.jpeg)
+  - Vãn cảnh ở chùa Todaiji (Đông Đại Tự).
+    ![27_todaiji_1.jpeg](/assets/2026_japan_trip/w3/27_todaiji_1.jpeg)
+  - Em bé và bầy Nai.
+    ![27_nai_1.jpeg](/assets/2026_japan_trip/w3/27_nai_1.jpeg)
+    
+    ![27_nai_2.jpeg](/assets/2026_japan_trip/w3/27_nai_2.jpeg)
+
+    ![27_nai_3.jpeg](/assets/2026_japan_trip/w3/27_nai_3.jpeg)
+  
+- Ngày 28, lượn lờ cố đô Kyoto, nơi có mật độ chùa chiến chắc vào loại top thế giới. Buổi sáng thong thả, cả nhà ăn sáng
+xong thì đi tàu lên Osaka, từ đó đón tàu đi Kyoto, sáng sớm có tuyết rơi lưa thưa, nhưng lúc xuất phát thì trời khá đẹp.
+3 bố con rủ nhau lên tháp Kyoto, đây cũng là lần đầu tiên mình đi lên trên đó, vợ không dám đi vì sợ độ cao, nói chung cũng
+chả có gì trên đó ngoài mấy cái ống nhóm, 2 thằng con thay nhau dùng ngắm ô tô ở các bãi đỗ rồi đoán đó là con xe gì ...
