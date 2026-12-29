@@ -6,7 +6,7 @@ nghỉ cuối kỳ nên quyết định cả nhà làm một chuyến mà lâu n
 
 ## Tuần đầu tiên công chiện (12-18/12).
 Tuần cho công việc, nhưng cũng cố gắng "la liếm" chỗ nào để tham gia cái giải chạy,
-mấy khi được sang tận Nhật Bản đâu :).
+mấy khi được sang tận Nhật Bản top đầu chạy bộ của thế giới đâu, phải tranh thủ chứ :).
 
 - Tính ra về nước cũng đã gần 5 năm, lần đi công tác trước cũng 3 năm rồi, nhưng đặt
 chân xuống sân bay vẫn thấy dường mọi thứ vẫn rất thuộc, dường như ngày hôm qua mình
@@ -236,3 +236,25 @@ có ai cho nó ăn hay không, ông con thứ 2 rất thích vuốt ve Nai :)).
 xong thì đi tàu lên Osaka, từ đó đón tàu đi Kyoto, sáng sớm có tuyết rơi lưa thưa, nhưng lúc xuất phát thì trời khá đẹp.
 3 bố con rủ nhau lên tháp Kyoto, đây cũng là lần đầu tiên mình đi lên trên đó, vợ không dám đi vì sợ độ cao, nói chung cũng
 chả có gì trên đó ngoài mấy cái ống nhóm, 2 thằng con thay nhau dùng ngắm ô tô ở các bãi đỗ rồi đoán đó là con xe gì ...
+  - Tháp Kyoto, nằm ngay ở trung tâm, chỗ ga Kyoto.
+    ![28_thap_kyoto.jpeg](/assets/2026_japan_trip/w3/28_thap_kyoto.jpeg)
+  - Từ tháp Kyoto, 2 em bé lên chỉ để ngắm ô tô.
+    ![28_thap_kyoto_1.jpeg](/assets/2026_japan_trip/w3/28_thap_kyoto_1.jpeg)
+  - Thấy chùa ngay dọc đường đi vãn cảnh, ghé vào chơi, mặc dù to vật vã nhưng có vẻ chùa này không ở trong danh sách nổi tiếng 
+  nên cũng ít người qua, thành ra lại hay, đi chùa cần yên tĩnh chứ không phải ồn ào.
+    ![28_chua_2.jpeg](/assets/2026_japan_trip/w3/28_chua_2.jpeg)
+
+    ![28_chua_1.jpeg](/assets/2026_japan_trip/w3/28_chua_1.jpeg)
+  - Kyomizu, 1 ngôi chùa nổi tiếng ở Kyoto, đường lên dốc chắc chạy trail được, đông nghịt người.
+    ![28_kyomizu.jpeg](/assets/2026_japan_trip/w3/28_kyomizu.jpeg)
+  - 1 thoáng Kyoto, góc nhìn từ 1 cái cầu qua đường.
+    ![28_1thoang_kyoto.jpeg](/assets/2026_japan_trip/w3/28_1thoang_kyoto.jpeg)
+  - 2 em bé lần đầu đến Kyoto.
+    ![28_embe_o_kyoto.jpeg](/assets/2026_japan_trip/w3/28_embe_o_kyoto.jpeg)
+
+    ![28_hoaanhdao_1.jpeg](/assets/2026_japan_trip/w3/28_hoaanhdao_1.jpeg)
+    
+- Ngày 29, vợ có việc đột xuất phải làm buổi sáng, thành ra cả nhà tiện thể thong thả nghỉ
+ngơi buổi sáng, để chiều đi lâu đài Osaka chơi.
+  
+    
