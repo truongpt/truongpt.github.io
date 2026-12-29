@@ -255,6 +255,22 @@ chả có gì trên đó ngoài mấy cái ống nhóm, 2 thằng con thay nhau 
     ![28_hoaanhdao_1.jpeg](/assets/2026_japan_trip/w3/28_hoaanhdao_1.jpeg)
     
 - Ngày 29, vợ có việc đột xuất phải làm buổi sáng, thành ra cả nhà tiện thể thong thả nghỉ
-ngơi buổi sáng, để chiều đi lâu đài Osaka chơi.
-  
+ngơi buổi sáng, để chiều đi thành Osaka chơi.
+  - Thành Osaka nhìn từ xa, thành cấu trúc gồm 2 vòng, mỗi vòng đều có hào nước.
+  Trước đây mình có qua chỗ thành Nagoya, hay Himeji, nhìn cấu trúc hình dáng chính đều giống giống nhau.
+    ![29_thanh_osaka_1.jpeg](/assets/2026_japan_trip/w3/29_thanh_osaka_1.jpeg)
     
+    ![29_thanh_osaka_2.jpeg](/assets/2026_japan_trip/w3/29_thanh_osaka_2.jpeg)
+  - Toà lâu đài chính, nằm ở giữa thành.
+    ![29_thanh_osaka_3.jpeg](/assets/2026_japan_trip/w3/29_thanh_osaka_3.jpeg)
+  
+  - Đi vãn cảnh quanh thành Osaka xong, cả nhà trở về gần chỗ trọ ở ga Namba, gần đó có khu chợ
+  đêm ngoài trời, đúng dịp nghỉ lễ tết dương nên đông đúc hẳn lên.
+    ![29_namba_1.jpeg](/assets/2026_japan_trip/w3/29_namba_1.jpeg)
+  - Thưởng thức món Takoyaki (bạch tuộc trộn bột thành hình tròn và nướng), một
+  trong những món ăn đường phố phổ biến ở Nhật.
+    ![29_namba_2.jpeg](/assets/2026_japan_trip/w3/29_namba_2.jpeg)
+  - Đi dạo dọc bờ sông kênh [Dotonbori](https://nippontravel.vn/pho-dotonbori), là con đường nhộn nhịp bậc nhất Osaka.
+    ![29_namba_3.jpeg](/assets/2026_japan_trip/w3/29_namba_3.jpeg)
+    
+- Ngày 30, tạm biệt Osaka ...
