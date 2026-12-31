@@ -273,4 +273,17 @@ ngơi buổi sáng, để chiều đi thành Osaka chơi.
   - Đi dạo dọc bờ sông kênh [Dotonbori](https://nippontravel.vn/pho-dotonbori), là con đường nhộn nhịp bậc nhất Osaka.
     ![29_namba_3.jpeg](/assets/2026_japan_trip/w3/29_namba_3.jpeg)
     
-- Ngày 30, tạm biệt Osaka ...
+- Ngày 30, tạm biệt Osaka, trở lại Tokyo.
+  - Tạm biệt Osaka, cả nhà lên tàu cao tốc.
+  ![30_bye_osaka.jpeg](/assets/2026_japan_trip/w3/30_bye_osaka.jpeg)
+  
+  ![30_bye_osaka_1.jpeg](/assets/2026_japan_trip/w3/30_bye_osaka_1.jpeg)
+
+  - Ghé qua Nagoya, ăn cơm trưa, caffe với mấy đứa em đang làm ở đây.
+  ![30_nagoya.jpeg](/assets/2026_japan_trip/w3/30_nagoya.jpeg)
+  
+  - Núi Phú Sỹ, ảnh chụp lúc tàu cao tốc đi qua vùng Shizuoka.
+  ![30_fuji.jpeg](/assets/2026_japan_trip/w3/30_fuji.jpeg)
+  
+  
+- Ngày 31, gặp gỡ lại những người bạn cũ.
