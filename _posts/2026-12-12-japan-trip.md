@@ -285,5 +285,18 @@ ngơi buổi sáng, để chiều đi thành Osaka chơi.
   - Núi Phú Sỹ, ảnh chụp lúc tàu cao tốc đi qua vùng Shizuoka.
     ![30_fuji.jpeg](/assets/2026_japan_trip/w3/30_fuji.jpeg)
   
-  
 - Ngày 31, gặp gỡ lại những người bạn cũ.
+  - Mấy anh chị em tụ tập nhà anh chị Minh Liên, quen biết nhau từ những năm 2008, 2009 khi cùng làm FPT Software,
+  từ đí đến giờ tuy không làm cùng nhưng anh chị em vẫn giữ liên lạc, thi thoảng cũng hỏi thăm nhau, với vắng mặt 
+  nhau thì cũng không nói xấu sau lưng.
+    ![31_ace.jpeg](/assets/2026_japan_trip/w3/31_ace.jpeg)
+    
+- Ngày 1/1, đón năm mới 2027 cùng nhà anh chị Minh Liên, non trưa cả nhà mình ra nghỉ ở gần sân bay Narita, đi bằng con NEXT (Narita Express) huyền thoại,
+  gọi nó là huyền thoại vì ngày xưa thường hay thấy nó lúc đi làm do cùng tuyến đường, con tàu khá đặc biệt, màu đỏ, đầu tàu trông như con robot.
+  - 6h50 theo đúng lịch cả bọn đi đón ánh mặt trời đầu năm, nhưng cuối cùng chỉ  mỗi vợ chồng mình dậy và ra đúng giờ,
+  tối qua trò chuyện khuya nên cũng không tiện gọi anh chị dậy. Đứng ngay trên bờ đê ở con sông cạnh nhà, ngắm mặt trời
+  năm mới có vẻ như là truyền thống của người Nhật, thấy nhiều nhà ra đón từ sớm để đón ánh mặt trời.
+    ![1_sun.jpeg](/assets/2026_japan_trip/w3/1_sun.jpeg)
+  - Ảnh Trường (tức là tôi) và Dương buổi sáng đầu năm đi ngắm mặt trời mọc.
+    ![1_truongduong.jpeg](/assets/2026_japan_trip/w3/1_truongduong.jpeg)
+    
