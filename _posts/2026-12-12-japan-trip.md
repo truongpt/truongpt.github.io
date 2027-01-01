@@ -9,7 +9,7 @@ Tuần cho công việc, nhưng cũng cố gắng "la liếm" chỗ nào để t
 mấy khi được sang tận Nhật Bản top đầu chạy bộ của thế giới đâu, phải tranh thủ chứ :).
 
 - Tính ra về nước cũng đã gần 5 năm, lần đi công tác trước cũng 3 năm rồi, nhưng đặt
-chân xuống sân bay vẫn thấy dường mọi thứ vẫn rất thuộc, dường như ngày hôm qua mình
+chân xuống sân bay vẫn thấy mọi thứ vẫn rất thuộc, dường như ngày hôm qua mình
 vẫn còn đang ở đây.
   - Poster ở sân bay, chỉnh chu của người Nhật.
     ![poster](/assets/2026_japan_trip/w1/poster.jpeg)
@@ -297,6 +297,6 @@ ngơi buổi sáng, để chiều đi thành Osaka chơi.
   tối qua trò chuyện khuya nên cũng không tiện gọi anh chị dậy. Đứng ngay trên bờ đê ở con sông cạnh nhà, ngắm mặt trời
   năm mới có vẻ như là truyền thống của người Nhật, thấy nhiều nhà ra đón từ sớm để đón ánh mặt trời.
     ![1_sun.jpeg](/assets/2026_japan_trip/w3/1_sun.jpeg)
-  - Ảnh Trường (tức là tôi) và Dương buổi sáng đầu năm đi ngắm mặt trời mọc.
+  - Ảnh Trường (tức là tôi) và Dương (tức là vợ tôi) buổi sáng đầu năm đi ngắm mặt trời mọc.
     ![1_truongduong.jpeg](/assets/2026_japan_trip/w3/1_truongduong.jpeg)
     
